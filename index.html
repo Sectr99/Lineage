@@ -3,12 +3,49 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Lineage</title>
+  <title>Lineage – Fantasy Family Tree Maker for RPG Campaigns &amp; Worldbuilding</title>
+  <meta name="description" content="Free family tree maker for tabletop RPG campaigns, worldbuilding and fiction. Map dynasties, noble houses and hereditary traits across generations, with automatic layout. Runs in your browser; no account." />
+  <link rel="canonical" href="https://lineage.dungeongadgets.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Dungeon Gadgets" />
+  <meta property="og:title" content="Lineage – Fantasy Family Tree Maker" />
+  <meta property="og:description" content="Map the dynasties and noble houses of your campaign across generations. Free, no account, and everything stays in your browser." />
+  <meta property="og:url" content="https://lineage.dungeongadgets.com/" />
+  <meta property="og:image" content="https://lineage.dungeongadgets.com/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="A fantasy family tree in Lineage: the Varne Dynasty across two generations, with the characters panel open" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Lineage",
+    "url": "https://lineage.dungeongadgets.com/",
+    "description": "Build and view family trees for tabletop RPG campaigns, worldbuilding and fiction. Everything stays in your browser.",
+    "applicationCategory": "DesignApplication",
+    "operatingSystem": "Any (web browser)",
+    "browserRequirements": "Requires JavaScript",
+    "image": "https://lineage.dungeongadgets.com/og.jpg",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "isPartOf": { "@type": "WebSite", "name": "Dungeon Gadgets", "url": "https://dungeongadgets.com/" }
+  }
+  </script>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,4 90,27 90,73 50,96 10,73 10,27' fill='%23f1ece1' stroke='%231a1714' stroke-width='8' stroke-linejoin='round'/%3E%3Cpolygon points='50,24 75,66 25,66' fill='none' stroke='%23a8261b' stroke-width='7' stroke-linejoin='round'/%3E%3C/svg%3E" />
 </head>
 <body>
-  <div id="root"></div>
+  <!-- Shown until the app loads (and to anything that reads the page without JavaScript); React replaces it. -->
+  <div id="root">
+    <main style="max-width: 40rem; margin: 0 auto; padding: 48px 24px; font: 18px/1.5 'Crimson Pro', Georgia, serif; overflow-y: auto;">
+      <h1 style="font: 600 30px/1 'Oswald', 'Arial Narrow', sans-serif; text-transform: uppercase; margin: 0 0 8px;">Lineage</h1>
+      <p style="margin: 0 0 16px; font-style: italic;">Family trees for campaigns and fiction</p>
+      <p>Lineage is a free family tree maker for tabletop RPG campaigns, worldbuilding and fiction. Add characters and their parents, partners, children and siblings, and the tree lays itself out, keeping couples side by side and children beneath them.</p>
+      <p>Each character has a record for name, titles, role, faction, species, age, pronouns, status and notes. Track social ties such as rivals, allies, mentors and guardians, and hereditary traits that pass to children. Keep several dynasties in one browser and import or export them.</p>
+      <p>No install or account: everything stays in your browser. Part of <a href="https://dungeongadgets.com/" style="color: inherit;">Dungeon Gadgets</a>, with <a href="https://tracker.dungeongadgets.com/" style="color: inherit;">Dungeon Tracker</a> and <a href="https://tokenforge.dungeongadgets.com/" style="color: inherit;">Token Forge</a>.</p>
+      <noscript><p><strong>Lineage needs JavaScript to run.</strong></p></noscript>
+    </main>
+  </div>
   <script type="module" src="/src/main.tsx"></script>
 </body>
 </html>
